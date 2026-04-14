@@ -1,0 +1,1080 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Khmer New Year 2026 · ចូលឆ្នាំថ្មី</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+/* ========== RESET & BASE ========== */
+*, *::before, *::after {
+  margin: 0; padding: 0; box-sizing: border-box;
+}
+
+:root {
+  --gold: #d4a017;
+  --gold-light: #f5d06b;
+  --gold-pale: #fdf3d4;
+  --crimson: #8b1a1a;
+  --crimson-deep: #5c0e0e;
+  --cream: #fdf6e3;
+  --cream-warm: #f9edd4;
+  --ink: #1a100a;
+  --ink-mid: #3d2210;
+  --ink-soft: #7a5230;
+  --smoke: rgba(255,255,255,0.07);
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Outfit', sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--cream);
+  color: var(--ink);
+  font-family: var(--font-body);
+  overflow-x: hidden;
+  cursor: default;
+}
+
+/* ========== SCROLLBAR ========== */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--cream); }
+::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 3px; }
+
+/* ========== UTILITY ========== */
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); }
+
+.reveal {
+  opacity: 0;
+  transform: translateY(32px);
+  transition: opacity 0.75s cubic-bezier(.22,.68,0,1.2), transform 0.75s cubic-bezier(.22,.68,0,1.2);
+}
+.reveal.visible { opacity: 1; transform: translateY(0); }
+.reveal-delay-1 { transition-delay: 0.1s; }
+.reveal-delay-2 { transition-delay: 0.2s; }
+.reveal-delay-3 { transition-delay: 0.3s; }
+.reveal-delay-4 { transition-delay: 0.4s; }
+.reveal-delay-5 { transition-delay: 0.5s; }
+.reveal-delay-6 { transition-delay: 0.6s; }
+
+/* ========== NAV ========== */
+nav {
+  position: fixed; top: 0; left: 0; width: 100%; z-index: 200;
+  padding: 0 6%;
+  display: flex; justify-content: space-between; align-items: center;
+  height: 64px;
+  transition: background 0.4s, backdrop-filter 0.4s;
+}
+nav.scrolled {
+  background: rgba(12, 5, 2, 0.88);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(212,160,23,0.15);
+}
+.nav-logo {
+  font-family: var(--font-display);
+  font-size: 22px;
+  color: var(--gold-light);
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-decoration: none;
+}
+.nav-links { display: flex; gap: 32px; list-style: none; }
+.nav-links a {
+  color: rgba(255,255,255,0.65);
+  text-decoration: none;
+  font-size: 13px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  font-weight: 400;
+  transition: color 0.2s;
+}
+.nav-links a:hover { color: var(--gold-light); }
+.nav-burger { display: none; flex-direction: column; gap: 5px; cursor: pointer; }
+.nav-burger span { width: 22px; height: 1.5px; background: var(--gold-light); display: block; transition: .3s; }
+
+/* ========== HERO ========== */
+.hero {
+  min-height: 100vh;
+  position: relative;
+  display: flex; align-items: center; justify-content: center;
+  text-align: center;
+  overflow: hidden;
+  background: var(--crimson-deep);
+}
+
+.hero-bg {
+  position: absolute; inset: 0;
+  background-image: url("https://res.cloudinary.com/rainforest-cruises/images/c_fill,g_auto/f_auto,q_auto/v1622465581/Khmer-New-Year-Main/Khmer-New-Year-Main.jpg");
+  background-size: cover; background-position: center;
+  transform: scale(1.06);
+  animation: heroZoom 18s ease-in-out infinite alternate;
+}
+@keyframes heroZoom { from { transform: scale(1.06); } to { transform: scale(1.14); } }
+
+.hero-overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(
+    160deg,
+    rgba(10,3,2,0.82) 0%,
+    rgba(90,14,14,0.55) 50%,
+    rgba(10,3,2,0.75) 100%
+  );
+}
+
+/* Decorative pattern top */
+.hero-pattern {
+  position: absolute; top: 0; left: 0; right: 0; height: 6px;
+  background: repeating-linear-gradient(90deg, var(--gold) 0, var(--gold) 30px, transparent 30px, transparent 36px);
+}
+
+.hero-content {
+  position: relative; z-index: 2;
+  padding: 120px 24px 80px;
+  max-width: 900px;
+}
+
+.hero-kite {
+  display: inline-block;
+  font-size: 11px; letter-spacing: 5px; text-transform: uppercase;
+  color: var(--gold);
+  background: rgba(212,160,23,0.1);
+  border: 1px solid rgba(212,160,23,0.3);
+  padding: 7px 18px;
+  border-radius: 2px;
+  margin-bottom: 28px;
+  font-family: var(--font-body);
+}
+
+.hero h1 {
+  font-family: var(--font-display);
+  font-size: clamp(42px, 8vw, 96px);
+  font-weight: 700;
+  color: white;
+  line-height: 1.08;
+  letter-spacing: -0.5px;
+  text-shadow: 0 4px 40px rgba(0,0,0,0.4);
+}
+.hero h1 em {
+  font-style: italic;
+  color: var(--gold-light);
+  display: block;
+}
+
+.hero-khmer {
+  font-family: var(--font-display);
+  font-size: clamp(20px, 3.5vw, 34px);
+  color: rgba(255,255,255,0.6);
+  margin-top: 10px;
+  font-weight: 400;
+  letter-spacing: 2px;
+}
+
+.hero-sub {
+  font-size: 16px;
+  color: rgba(255,255,255,0.55);
+  margin-top: 20px;
+  font-weight: 300;
+  letter-spacing: 0.3px;
+  max-width: 500px;
+  margin-left: auto; margin-right: auto;
+  line-height: 1.7;
+}
+
+.hero-btns {
+  display: flex; gap: 14px; justify-content: center;
+  margin-top: 36px; flex-wrap: wrap;
+}
+
+.btn-primary {
+  padding: 14px 34px;
+  background: var(--gold);
+  color: var(--ink);
+  border: none; border-radius: 2px;
+  font-family: var(--font-body);
+  font-size: 13px; font-weight: 700;
+  letter-spacing: 1.5px; text-transform: uppercase;
+  cursor: pointer; transition: .25s;
+  text-decoration: none; display: inline-block;
+}
+.btn-primary:hover { background: var(--gold-light); transform: translateY(-2px); }
+
+.btn-ghost {
+  padding: 13px 32px;
+  background: transparent;
+  color: rgba(255,255,255,0.75);
+  border: 1px solid rgba(255,255,255,0.3);
+  border-radius: 2px;
+  font-family: var(--font-body);
+  font-size: 13px; font-weight: 400;
+  letter-spacing: 1.5px; text-transform: uppercase;
+  cursor: pointer; transition: .25s;
+  text-decoration: none; display: inline-block;
+}
+.btn-ghost:hover { border-color: var(--gold); color: var(--gold); transform: translateY(-2px); }
+
+.hero-scroll {
+  position: absolute; bottom: 40px; left: 50%;
+  transform: translateX(-50%); z-index: 2;
+  display: flex; flex-direction: column; align-items: center; gap: 8px;
+  color: rgba(255,255,255,0.35); font-size: 10px; letter-spacing: 3px; text-transform: uppercase;
+}
+.scroll-line {
+  width: 1px; height: 50px;
+  background: linear-gradient(to bottom, rgba(212,160,23,0.8), transparent);
+  animation: scrollPulse 2s ease-in-out infinite;
+}
+@keyframes scrollPulse { 0%,100% { opacity: .4; transform: scaleY(1); } 50% { opacity: 1; transform: scaleY(1.1); } }
+
+/* ========== SECTION SCAFFOLD ========== */
+.section {
+  padding: 100px 8%;
+}
+
+.section-head { text-align: center; margin-bottom: 64px; }
+.section-eyebrow {
+  display: inline-block;
+  font-size: 11px; letter-spacing: 4px; text-transform: uppercase;
+  color: var(--gold);
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+.section-title {
+  font-family: var(--font-display);
+  font-size: clamp(32px, 4vw, 52px);
+  font-weight: 700;
+  color: var(--crimson-deep);
+  line-height: 1.15;
+}
+.section-rule {
+  width: 48px; height: 2px;
+  background: var(--gold);
+  margin: 16px auto 0;
+}
+.section-desc {
+  font-size: 17px; color: var(--ink-soft);
+  max-width: 620px; margin: 20px auto 0;
+  line-height: 1.8; font-weight: 300;
+}
+
+/* ========== ABOUT ========== */
+.about-section {
+  background: var(--cream);
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.about-img-wrap {
+  position: relative;
+}
+.about-img-wrap::before {
+  content: '';
+  position: absolute;
+  top: -14px; left: -14px;
+  right: 14px; bottom: 14px;
+  border: 1px solid var(--gold);
+  border-radius: 2px;
+  z-index: 0;
+}
+.about-img-wrap img {
+  position: relative; z-index: 1;
+  width: 100%; border-radius: 2px;
+  display: block;
+  aspect-ratio: 4/5;
+  object-fit: cover;
+  filter: saturate(1.1) contrast(1.05);
+}
+
+.about-text { padding: 10px 0; }
+.about-text .section-eyebrow { display: block; text-align: left; }
+.about-text .section-title { text-align: left; }
+.about-text .section-rule { margin-left: 0; }
+.about-text p {
+  font-size: 16px; line-height: 1.85;
+  color: var(--ink-mid);
+  margin-top: 20px;
+  font-weight: 300;
+}
+.about-text p + p { margin-top: 14px; }
+
+.about-stats {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 20px; margin-top: 36px;
+}
+.stat-box {
+  background: var(--crimson-deep);
+  color: white;
+  padding: 20px 22px;
+  border-radius: 2px;
+}
+.stat-num {
+  font-family: var(--font-display);
+  font-size: 38px; font-weight: 700;
+  color: var(--gold-light);
+  display: block; line-height: 1;
+}
+.stat-label {
+  font-size: 12px; color: rgba(255,255,255,0.55);
+  letter-spacing: 1px; margin-top: 4px;
+  display: block;
+}
+
+/* ========== TRADITIONS ========== */
+.traditions-section {
+  background: var(--crimson-deep);
+  position: relative; overflow: hidden;
+}
+.traditions-section::before {
+  content: '';
+  position: absolute; inset: 0;
+  background-image: repeating-linear-gradient(
+    45deg,
+    rgba(212,160,23,0.03) 0, rgba(212,160,23,0.03) 1px,
+    transparent 1px, transparent 12px
+  );
+}
+.traditions-section .section-title { color: white; }
+.traditions-section .section-desc { color: rgba(255,255,255,0.5); }
+
+.tradition-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2px;
+  background: rgba(212,160,23,0.1);
+  border: 1px solid rgba(212,160,23,0.12);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.tradition-card {
+  background: rgba(0,0,0,0.35);
+  padding: 40px 32px;
+  transition: background 0.3s;
+  position: relative;
+}
+.tradition-card::after {
+  content: '';
+  position: absolute;
+  bottom: 0; left: 32px; right: 32px;
+  height: 1px;
+  background: rgba(212,160,23,0.1);
+}
+.tradition-card:hover { background: rgba(212,160,23,0.08); }
+
+.tradition-icon {
+  font-size: 28px; display: block; margin-bottom: 18px;
+  line-height: 1;
+}
+.tradition-card h3 {
+  font-family: var(--font-display);
+  font-size: 22px; font-weight: 600;
+  color: var(--gold-light);
+  margin-bottom: 10px;
+}
+.tradition-card p {
+  font-size: 14px; color: rgba(255,255,255,0.55);
+  line-height: 1.75; font-weight: 300;
+}
+
+/* ========== COUNTDOWN ========== */
+.countdown-section {
+  background: linear-gradient(135deg, #0f0500 0%, #1a0808 40%, #0a0202 100%);
+  padding: 100px 8%;
+  text-align: center;
+  position: relative; overflow: hidden;
+}
+.countdown-section::before {
+  content: 'ឆ្នាំ';
+  position: absolute;
+  font-family: var(--font-display);
+  font-size: 320px;
+  color: rgba(212,160,23,0.04);
+  top: 50%; left: 50%;
+  transform: translate(-50%,-50%);
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+.countdown-section .section-title { color: var(--gold-light); }
+.countdown-section .section-desc { color: rgba(255,255,255,0.4); }
+
+.countdown-wrap {
+  display: flex; justify-content: center;
+  gap: 0; margin-top: 60px;
+  flex-wrap: wrap;
+}
+
+.count-unit {
+  text-align: center;
+  padding: 32px 44px;
+  position: relative;
+}
+.count-unit + .count-unit::before {
+  content: ':';
+  position: absolute;
+  left: -4px; top: 50%; transform: translateY(-50%);
+  font-family: var(--font-display);
+  font-size: 48px; color: rgba(212,160,23,0.3);
+  font-weight: 300;
+}
+.count-num {
+  display: block;
+  font-family: var(--font-display);
+  font-size: clamp(52px, 7vw, 88px);
+  font-weight: 700;
+  color: var(--gold-light);
+  line-height: 1;
+  min-width: 2ch;
+  text-align: center;
+}
+.count-label {
+  display: block;
+  font-size: 10px; letter-spacing: 4px; text-transform: uppercase;
+  color: rgba(255,255,255,0.3);
+  margin-top: 8px;
+}
+
+.countdown-msg {
+  margin-top: 50px;
+  font-family: var(--font-display);
+  font-size: 22px; font-style: italic;
+  color: rgba(212,160,23,0.5);
+}
+
+/* ========== GREETINGS ========== */
+.greetings-section { background: var(--cream-warm); }
+
+.greetings-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  margin-top: 20px;
+}
+.greeting-card {
+  background: white;
+  border: 1px solid rgba(212,160,23,0.2);
+  border-radius: 2px;
+  padding: 36px 30px;
+  transition: .3s;
+  position: relative; overflow: hidden;
+  cursor: pointer;
+}
+.greeting-card::before {
+  content: '';
+  position: absolute; top: 0; left: 0;
+  width: 100%; height: 3px;
+  background: linear-gradient(90deg, var(--gold), var(--crimson));
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform .35s ease;
+}
+.greeting-card:hover::before { transform: scaleX(1); }
+.greeting-card:hover { transform: translateY(-5px); box-shadow: 0 20px 50px rgba(139,26,26,0.1); }
+
+.greeting-lang {
+  font-size: 10px; letter-spacing: 4px; text-transform: uppercase;
+  color: var(--gold); font-weight: 600; margin-bottom: 12px;
+}
+.greeting-main {
+  font-family: var(--font-display);
+  font-size: 28px; font-weight: 700;
+  color: var(--crimson-deep);
+  line-height: 1.25; margin-bottom: 10px;
+}
+.greeting-roman {
+  font-size: 14px; color: var(--ink-soft);
+  font-style: italic; margin-bottom: 8px;
+}
+.greeting-meaning {
+  font-size: 13px; color: #999;
+  line-height: 1.6;
+}
+
+/* ========== GALLERY ========== */
+.gallery-section { background: var(--ink); overflow: hidden; }
+.gallery-section .section-title { color: white; }
+.gallery-section .section-desc { color: rgba(255,255,255,0.4); }
+
+.gallery-masonry {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: auto;
+  gap: 3px;
+  margin-top: 50px;
+}
+.gallery-item {
+  position: relative; overflow: hidden;
+  background: #111;
+}
+.gallery-item:nth-child(1) { grid-row: span 2; }
+.gallery-item:nth-child(4) { grid-column: span 2; }
+
+.gallery-item img {
+  width: 100%; height: 100%;
+  object-fit: cover; display: block;
+  transition: transform .6s ease, filter .4s;
+  min-height: 220px;
+}
+.gallery-item:hover img {
+  transform: scale(1.07);
+  filter: brightness(0.7) saturate(1.2);
+}
+.gallery-overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.75), transparent);
+  opacity: 0; transition: opacity .35s;
+  display: flex; align-items: flex-end;
+  padding: 20px 18px;
+}
+.gallery-item:hover .gallery-overlay { opacity: 1; }
+.gallery-caption {
+  font-family: var(--font-display);
+  font-size: 16px; color: white; font-weight: 600;
+}
+
+/* ========== PRAYER BANNER ========== */
+.prayer-section {
+  padding: 120px 8%;
+  background: var(--crimson-deep);
+  text-align: center;
+  position: relative; overflow: hidden;
+}
+.prayer-section::before, .prayer-section::after {
+  content: '❋';
+  position: absolute;
+  font-size: 280px;
+  color: rgba(212,160,23,0.04);
+  top: 50%; transform: translateY(-50%);
+  line-height: 1;
+}
+.prayer-section::before { left: -60px; }
+.prayer-section::after { right: -60px; }
+
+.prayer-inner { position: relative; z-index: 1; }
+.prayer-quote {
+  font-family: var(--font-display);
+  font-size: clamp(22px, 3.5vw, 40px);
+  font-weight: 400;
+  font-style: italic;
+  color: rgba(255,255,255,0.88);
+  line-height: 1.7;
+  max-width: 760px;
+  margin: 0 auto 28px;
+}
+.prayer-quote strong {
+  color: var(--gold-light);
+  font-style: normal;
+}
+.prayer-attr {
+  font-size: 12px; letter-spacing: 4px; text-transform: uppercase;
+  color: rgba(255,255,255,0.3);
+}
+
+/* ========== DEITIES STRIP ========== */
+.deity-strip {
+  background: var(--gold);
+  padding: 18px 8%;
+  display: flex; gap: 30px; align-items: center;
+  overflow: hidden;
+}
+.deity-text {
+  font-family: var(--font-display);
+  font-size: 20px; color: var(--crimson-deep);
+  font-weight: 700; white-space: nowrap;
+  animation: marquee 18s linear infinite;
+  display: flex; gap: 40px;
+}
+@keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+/* ========== FOOTER ========== */
+footer {
+  background: var(--ink);
+  padding: 60px 8% 36px;
+  color: rgba(255,255,255,0.35);
+}
+.footer-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 40px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid rgba(255,255,255,0.07);
+  margin-bottom: 28px;
+}
+.footer-brand .logo {
+  font-family: var(--font-display);
+  font-size: 26px; color: var(--gold-light);
+  font-weight: 700; display: block; margin-bottom: 12px;
+}
+.footer-brand p {
+  font-size: 13px; line-height: 1.65; color: rgba(255,255,255,0.35);
+}
+.footer-col h4 {
+  font-size: 11px; letter-spacing: 3px; text-transform: uppercase;
+  color: var(--gold); margin-bottom: 16px;
+}
+.footer-col ul { list-style: none; }
+.footer-col ul li { margin-bottom: 8px; }
+.footer-col ul a {
+  color: rgba(255,255,255,0.35); text-decoration: none;
+  font-size: 14px; transition: color .2s;
+}
+.footer-col ul a:hover { color: var(--gold-light); }
+.footer-bottom {
+  display: flex; justify-content: space-between; align-items: center;
+  flex-wrap: wrap; gap: 10px;
+}
+.footer-bottom p { font-size: 12px; }
+.footer-heart { color: #e85; }
+
+/* ========== RESPONSIVE ========== */
+@media (max-width: 900px) {
+  .nav-links { display: none; }
+  .nav-burger { display: flex; }
+  .about-grid { grid-template-columns: 1fr; gap: 40px; }
+  .about-img-wrap { max-width: 480px; margin: 0 auto; }
+  .gallery-masonry { grid-template-columns: 1fr 1fr; }
+  .gallery-item:nth-child(1) { grid-row: span 1; }
+  .gallery-item:nth-child(4) { grid-column: span 1; }
+  .footer-inner { grid-template-columns: 1fr; }
+  .count-unit { padding: 20px 24px; }
+  .count-unit + .count-unit::before { display: none; }
+}
+
+@media (max-width: 600px) {
+  .section { padding: 70px 6%; }
+  .gallery-masonry { grid-template-columns: 1fr; }
+  nav { padding: 0 5%; }
+  .hero-content { padding: 100px 16px 70px; }
+}
+
+
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a href="#" class="nav-logo">ចូលឆ្នាំថ្មី</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#traditions">Traditions</a></li>
+    <li><a href="#countdown">Countdown</a></li>
+    <li><a href="#greetings">Greetings</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+  </ul>
+  <div class="nav-burger" onclick="document.querySelector('.nav-links').style.display = document.querySelector('.nav-links').style.display === 'flex' ? 'none' : 'flex'; document.querySelector('.nav-links').style.flexDirection = 'column'; document.querySelector('.nav-links').style.position = 'absolute'; document.querySelector('.nav-links').style.top = '64px'; document.querySelector('.nav-links').style.left = '0'; document.querySelector('.nav-links').style.width = '100%'; document.querySelector('.nav-links').style.background = 'rgba(12,5,2,0.97)'; document.querySelector('.nav-links').style.padding = '20px 6%';">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="hero-overlay" aria-hidden="true"></div>
+  <div class="hero-pattern" aria-hidden="true"></div>
+  <div class="hero-content">
+    <div class="hero-kite">Cambodia · April 14 – 16, 2026</div>
+    <h1>
+      Happy<br>
+      <em id="typing-target">Khmer New Year</em>
+    </h1>
+    <p class="hero-khmer">សួស្តីឆ្នាំថ្មី ២៥៧០</p>
+    <p class="hero-sub">May the new year bring boundless blessings, good health, and prosperity to you and all your loved ones.</p>
+    <div class="hero-btns">
+      <a href="#traditions" class="btn-primary">Explore Traditions</a>
+      <a href="#countdown" class="btn-ghost">See Countdown</a>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <div class="scroll-line"></div>
+    <span>scroll</span>
+  </div>
+</section>
+
+<!-- MARQUEE STRIP -->
+<div class="deity-strip" aria-hidden="true">
+  <div class="deity-text">
+    <span>✦ ចូលឆ្នាំថ្មី</span>
+    <span>✦ Happy Khmer New Year</span>
+    <span>✦ Bon Chaul Chhnam Thmey</span>
+    <span>✦ សុខ​សប្បាយ</span>
+    <span>✦ ជូនពរជ័យជំនះ</span>
+    <span>✦ ចូលឆ្នាំថ្មី</span>
+    <span>✦ Happy Khmer New Year</span>
+    <span>✦ Bon Chaul Chhnam Thmey</span>
+    <span>✦ សុខ​សប្បាយ</span>
+    <span>✦ ជូនពរជ័យជំនះ</span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="section about-section" id="about">
+  <div class="about-grid">
+    <div class="about-img-wrap reveal">
+      <img
+        src="https://thebettercambodia.com/wp-content/uploads/2025/08/Angkor-Wat-Crowned-Asias-Most-Loved-Attraction-in-2025-by-Tripadvisor.webp"
+        alt="Angkor Wat at sunrise — a symbol of Cambodia's heritage"
+        loading="lazy"
+      >
+    </div>
+    <div class="about-text reveal reveal-delay-2">
+      <span class="section-eyebrow">About the Festival</span>
+      <h2 class="section-title">Bon Chaul<br>Chhnam Thmey</h2>
+      <div class="section-rule" style="margin-left:0"></div>
+      <p>Khmer New Year — known in Khmer as <em>Bon Chaul Chhnam Thmey</em> — is the most cherished festival in Cambodia. Celebrated over three days each April, it marks the end of the harvest season and the beginning of a new lunar year.</p>
+      <p>Families reunite, homes are cleaned and decorated, monks receive offerings at pagodas, and communities gather for traditional music, games, and water blessings. It is a moment of gratitude, renewal, and deep spiritual meaning.</p>
+      <!-- <p>បុណ្យចូលឆ្នាំខ្មែរ — ត្រូវបានគេស្គាល់ជាភាសាខ្មែរថា បុណ្យចូលឆ្នាំថ្មី (Bon Chaul Chhnam Thmey) — គឺជាពិធីបុណ្យដ៏មានតម្លៃបំផុតនៅក្នុងប្រទេសកម្ពុជា។ ប្រារព្ធឡើងរយៈពេលបីថ្ងៃរៀងរាល់ខែមេសា វាជាសញ្ញានៃការបញ្ចប់នៃរដូវប្រមូលផល និងការចាប់ផ្តើមនៃឆ្នាំថ្មីតាមច័ន្ទគតិ។
+
+ក្រុមគ្រួសារជួបជុំគ្នា ផ្ទះសម្បែងត្រូវបានសម្អាត និងតុបតែង ព្រះសង្ឃទទួលគ្រឿងសក្ការៈនៅតាមវត្តអារាម និងសហគមន៍ជួបជុំគ្នាសម្រាប់តន្ត្រីប្រពៃណី ល្បែងប្រជាប្រិយ និងពិធីស្រោចទឹក។ វាគឺជាពេលវេលានៃការដឹងគុណ ការបន្តជាថ្មី និងអត្ថន័យខាងវិញ្ញាណដ៏ជ្រាលជ្រៅ។</p> -->
+      <div class="about-stats">
+        <div class="stat-box reveal reveal-delay-3">
+          <span class="stat-num">3</span>
+          <span class="stat-label">Days of celebration</span>
+        </div>
+        <div class="stat-box reveal reveal-delay-4">
+          <span class="stat-num">2570</span>
+          <span class="stat-label">Buddhist calendar year</span>
+        </div>
+        <div class="stat-box reveal reveal-delay-3">
+          <span class="stat-num">17M</span>
+          <span class="stat-label">Cambodians celebrating</span>
+        </div>
+        <div class="stat-box reveal reveal-delay-4">
+          <span class="stat-num">April</span>
+          <span class="stat-label">14 – 16, 2026</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRADITIONS -->
+<section class="section traditions-section" id="traditions">
+  <div class="section-head">
+    <span class="section-eyebrow">Cultural Heritage</span>
+    <h2 class="section-title reveal">Sacred Traditions</h2>
+    <div class="section-rule"></div>
+    <p class="section-desc reveal reveal-delay-1">Each tradition carries centuries of meaning, connecting present generations to the wisdom and spirit of their ancestors.</p>
+  </div>
+  <div class="tradition-cards">
+    <div class="tradition-card reveal reveal-delay-1">
+      <span class="tradition-icon">🛕</span>
+      <h3>Pagoda Offerings <p>(ពិធីដង្វាយនៅវត្ត)</p></h3>
+      <p>Families bring fragrant flowers, incense, and food to pagodas to honor monks and ancestors, seeking blessings and merit for the coming year.</p>
+       <!-- <p>ក្រុមគ្រួសារនានាយកផ្កាក្រអូប ធូប និងម្ហូបអាហារទៅវត្តអារាម ដើម្បីឧទ្ទិសដល់ព្រះសង្ឃ និងបុព្វបុរស ដើម្បីស្វែងរកពរជ័យ និងកុសលផលបុណ្យសម្រាប់ឆ្នាំខាងមុខ។</p> -->
+    </div>
+    <div class="tradition-card reveal reveal-delay-2">
+      <span class="tradition-icon">💦</span>
+      <h3>Water Blessings <p>(ស្រោចទឹក)</p></h3>
+      <p>Scented water is gently poured over elders' hands and sacred statues — washing away misfortune and welcoming pure new beginnings.</p>
+       <!-- <p>ទឹកក្រអូបត្រូវបានចាក់ថ្នមៗលើដៃរបស់ព្រឹទ្ធាចារ្យ និងរូបសំណាកពិសិដ្ឋ — លាងសម្អាតសំណាងអាក្រក់ចេញ និងស្វាគមន៍ការចាប់ផ្តើមថ្មីដ៏បរិសុទ្ធ។</p> -->
+    </div>
+    <div class="tradition-card reveal reveal-delay-3">
+      <span class="tradition-icon">🎯</span>
+      <h3>Traditional Games <p>(ល្បែងប្រពៃណីខ្មែរ)</p></h3>
+      <p>Bos Angkunh, Chhoung, and Leak Kanseng bring villages alive with joyful competition, laughter, and the warm spirit of community.</p>
+       <!-- <p>បុសអង្គគុញ ឈូង និងលេចកន្សែង ធ្វើឱ្យភូមិនានាមានភាពរស់រវើកជាមួយនឹងការប្រកួតប្រជែងដ៏រីករាយ សំណើច និងស្មារតីសហគមន៍ដ៏កក់ក្តៅ។</p> -->
+    </div>
+    <div class="tradition-card reveal reveal-delay-1">
+      <span class="tradition-icon">🏔️</span>
+      <h3>Sand Mountains <p>(ភ្នំខ្សាច់)</p></h3>
+      <!-- <p>ការសាងសង់ស្តូបរាងកោណពីខ្សាច់នៅទីធ្លាវត្ត គឺជាទង្វើនិមិត្តរូបនៃការប្រមូលផ្ដុំកម្មល្អ និងបុណ្យកុសលខាងវិញ្ញាណ។</p> -->
+      <p>Building cone-shaped stupas from sand at the pagoda courtyard is a symbolic act of accumulating good karma and spiritual merit.</p>
+    </div>
+    <div class="tradition-card reveal reveal-delay-2">
+      <span class="tradition-icon">🕯️</span>
+      <h3>Ancestor Remembranc <p>(ពិធីរំលឹកដល់បុព្វបុរស)</p></h3>
+      <p>Incense is lit and offerings prepared to honor those who came before — keeping family bonds alive across the veil of time.</p>
+       <!-- <p>ធូប​ត្រូវ​បាន​ដុត និង​គ្រឿង​បូជា​ត្រូវ​បាន​រៀបចំ​ដើម្បី​គោរព​ដល់​អ្នក​ដែល​បាន​មក​មុន — ដែល​រក្សា​ចំណង​គ្រួសារ​ឲ្យ​នៅ​គង់វង្ស​ឆ្លងកាត់​វាំងនន​នៃ​ពេលវេលា។</p> -->
+    </div>
+    <div class="tradition-card reveal reveal-delay-3">
+      <span class="tradition-icon">🎶</span>
+      <h3>Pinpeat Music</h3>
+      <p>The enchanting sounds of the pinpeat orchestra — gongs, xylophones, and oboes — fill the air with the ancient soul of Cambodia.</p>
+       <!-- <p>សំឡេងដ៏មានមន្តស្នេហ៍របស់វង់ភ្លេងពិណពាត - គង សាយឡូហ្វូន និងអូបូ - បំពេញបរិយាកាសដោយព្រលឹងបុរាណរបស់កម្ពុជា។</p> -->
+    </div>
+  </div>
+</section>
+
+<!-- COUNTDOWN -->
+<section class="countdown-section" id="countdown">
+  <div class="section-head">
+    <span class="section-eyebrow" style="color:rgba(212,160,23,0.7)">Time Remaining</span>
+    <h2 class="section-title reveal">Countdown to the New Year</h2>
+    <div class="section-rule"></div>
+    <p class="section-desc reveal reveal-delay-1">The celebration begins on April 13, 2026 at midnight in Phnom Penh.</p>
+  </div>
+  <div class="countdown-wrap reveal">
+    <div class="count-unit">
+      <span class="count-num" id="cd-days">00</span>
+      <span class="count-label">Days</span>
+    </div>
+    <div class="count-unit">
+      <span class="count-num" id="cd-hours">00</span>
+      <span class="count-label">Hours</span>
+    </div>
+    <div class="count-unit">
+      <span class="count-num" id="cd-mins">00</span>
+      <span class="count-label">Minutes</span>
+    </div>
+    <div class="count-unit">
+      <span class="count-num" id="cd-secs">00</span>
+      <span class="count-label">Seconds</span>
+    </div>
+  </div>
+  <p class="countdown-msg reveal reveal-delay-2" id="countdown-msg">"The new year awaits with open arms..."</p>
+</section>
+
+<!-- GREETINGS -->
+<section class="section greetings-section" id="greetings">
+  <div class="section-head">
+    <span class="section-eyebrow">New Year Wishes</span>
+    <h2 class="section-title reveal">Say It in Every Way</h2>
+    <div class="section-rule"></div>
+    <p class="section-desc reveal reveal-delay-1">Share the joy and warmth of Khmer New Year with these heartfelt greetings.</p>
+  </div>
+  <div class="greetings-grid">
+    <div class="greeting-card reveal reveal-delay-1">
+      <div class="greeting-lang">Khmer Script</div>
+      <div class="greeting-main">សួស្តីឆ្នាំថ្មី</div>
+      <div class="greeting-roman">Suosdey Chhnam Thmey</div>
+      <div class="greeting-meaning">The traditional Khmer New Year greeting — warm and universally understood.</div>
+    </div>
+    <div class="greeting-card reveal reveal-delay-2">
+      <div class="greeting-lang">English</div>
+      <div class="greeting-main">Happy Khmer New Year</div>
+      <div class="greeting-meaning">Wishing you joy, health, love, and boundless prosperity in the year ahead.</div>
+    </div>
+    <div class="greeting-card reveal reveal-delay-3">
+      <div class="greeting-lang">Blessing</div>
+      <div class="greeting-main">ជូនពរជ័យជំនះ</div>
+      <div class="greeting-roman">Choun por chey chumneas</div>
+      <div class="greeting-meaning">A powerful blessing meaning: "I wish you victory and lasting success."</div>
+    </div>
+    <div class="greeting-card reveal reveal-delay-1">
+      <div class="greeting-lang">Good Health</div>
+      <div class="greeting-main">មានសុខភាពល្អ</div>
+      <div class="greeting-roman">Mien sokhapheap l'or</div>
+      <div class="greeting-meaning">A wish for good health — the most precious gift of all.</div>
+    </div>
+    <div class="greeting-card reveal reveal-delay-2">
+      <div class="greeting-lang">Prosperity</div>
+      <div class="greeting-main">រុងរឿងសំណាង</div>
+      <div class="greeting-roman">Rong roeung samnang</div>
+      <div class="greeting-meaning">Wishing you brilliant fortune and a prosperous life ahead.</div>
+    </div>
+    <div class="greeting-card reveal reveal-delay-3">
+      <div class="greeting-lang">Joy & Peace</div>
+      <div class="greeting-main">សុខ​សប្បាយ</div>
+      <div class="greeting-roman">Sokh sabay</div>
+      <div class="greeting-meaning">The simplest and most heartfelt greeting — "be happy and at peace."</div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section gallery-section" id="gallery">
+  <div class="section-head">
+    <span class="section-eyebrow" style="color:rgba(212,160,23,0.7)">Moments & Memory</span>
+    <h2 class="section-title reveal">A Visual Celebration</h2>
+    <div class="section-rule"></div>
+    <p class="section-desc reveal reveal-delay-1">Glimpses of the beauty, spirit, and sacred joy of Khmer New Year.</p>
+  </div>
+  <div class="gallery-masonry reveal">
+    <div class="gallery-item">
+      <img src="https://i.redd.it/lm793pneox1b1.jpg" alt="Angkor Wat" loading="lazy">
+      <div class="gallery-overlay"><span class="gallery-caption">Angkor Wat at dawn</span></div>
+    </div>
+    <div class="gallery-item">
+      <img src="https://media-cdn.tripadvisor.com/media/attractions-splice-spp-674x446/06/71/df/e7.jpg" alt="Apsara dance" loading="lazy"
+        onerror="this.src='https://images.unsplash.com/photo-1604999333679-b86d54738315?w=800'">
+      <div class="gallery-overlay"><span class="gallery-caption">Apsara dance performance</span></div>
+    </div>
+    <div class="gallery-item">
+      <img src="https://www.visit-angkor.org/wp-content/uploads/2019/04/trot-dance-khmer-new-year-cambodia-1024x596.jpg" alt="Monks" loading="lazy"
+        onerror="this.src='https://images.unsplash.com/photo-1545558014-8692077e9b5c?w=800'">
+      <div class="gallery-overlay"><span class="gallery-caption">Trot Dance</span></div>
+    </div>
+    <div class="gallery-item">
+      <img src="https://cms.siemreaper.click/uploads/Phnom_Penh_Walk_Street3_a571c3bceb.jpg" alt="Phnom Penh skyline" loading="lazy"
+        onerror="this.src='https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800'">
+      <div class="gallery-overlay"><span class="gallery-caption">Phnom Penh riverside</span></div>
+    </div>
+    <div class="gallery-item">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Cambodia_monk.jpg/640px-Cambodia_monk.jpg" alt="Cambodian monk" loading="lazy"
+        onerror="this.src='https://images.unsplash.com/photo-1600267185393-1b4e5d2a8e4a?w=800'">
+      <div class="gallery-overlay"><span class="gallery-caption">Spiritual offerings</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- PRAYER -->
+<section class="prayer-section">
+  <div class="prayer-inner">
+    <div class="section-rule" style="margin-bottom:40px"></div>
+    <blockquote class="prayer-quote reveal">
+      "May the new year wash away all sorrow,<br>
+      bring <strong>health</strong> to your family,<br>
+      <strong>light</strong> to your every path,<br>
+      and <strong>love</strong> to fill your heart.<br><br>
+      សុខ​សប្បាយ ចូលឆ្នាំថ្មី"
+    </blockquote>
+    <p class="prayer-attr reveal reveal-delay-2">— A Traditional Khmer Blessing</p>
+    <div class="section-rule" style="margin-top:40px"></div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="logo">ចូលឆ្នាំថ្មី ២៥៧០</span>
+      <p>A celebration of Cambodian heritage, joy, and the enduring spirit of the Khmer people. Wishing peace and prosperity to all.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Navigate</h4>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#traditions">Traditions</a></li>
+        <li><a href="#countdown">Countdown</a></li>
+        <li><a href="#greetings">Greetings</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>The Festival</h4>
+      <ul>
+        <li><a href="#about">Khmer New Year</a></li>
+        <li><a href="#traditions">Sacred Traditions</a></li>
+        <li><a href="#greetings">New Year Wishes</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>Made with <span class="footer-heart">♥</span> for Khmer New Year 2026 · Cambodia</p>
+    <p>April 13 – 15, 2026</p>
+  </div>
+</footer>
+
+<script>
+/* NAV SCROLL */
+const navbar = document.getElementById('navbar');
+window.addEventListener('scroll', () => {
+  navbar.classList.toggle('scrolled', window.scrollY > 60);
+});
+
+/* TYPING HERO */
+const phrases = [
+  { text: 'Khmer New Year' },
+  { text: 'ចូលឆ្នាំថ្មី' },
+  { text: 'Bon Chaul Chhnam Thmey' },
+];
+
+let pi = 0, ci = 0, deleting = false;
+const tel = document.getElementById('typing-target');
+
+function typeLoop() {
+  const text = phrases[pi].text;
+
+  if (!deleting) {
+    tel.textContent = text.substring(0, ci + 1);
+    ci++;
+    if (ci === text.length) {
+      deleting = true;
+      return setTimeout(typeLoop, 2000);
+    }
+  } else {
+    tel.textContent = text.substring(0, ci - 1);
+    ci--;
+    if (ci === 0) {
+      deleting = false;
+      pi = (pi + 1) % phrases.length;
+    }
+  }
+
+  setTimeout(typeLoop, deleting ? 40 : 90);
+}
+typeLoop();
+
+/* COUNTDOWN (AUTO NEXT YEAR FIXED) */
+let timer;
+
+function getNextKhmerNewYear() {
+  const now = new Date();
+  let year = now.getFullYear();
+
+  // Khmer New Year target (April 13, midnight Cambodia time)
+  let target = new Date(`April 13, ${year} 00:00:00 GMT+0700`);
+
+  // If already passed → move to next year
+  if (now > target) {
+    target = new Date(`April 13, ${year + 1} 00:00:00 GMT+0700`);
+  }
+
+  return target;
+}
+
+function updateCountdown() {
+  const now = new Date();
+
+  const start = new Date('2026-04-13T00:00:00+07:00');
+  const end = new Date('2026-04-16T23:59:59+07:00');
+
+  // 🎉 DURING KHMER NEW YEAR
+  if (now >= start && now <= end) {
+    document.getElementById('cd-days').textContent = '🎉';
+    document.getElementById('cd-hours').textContent = '🎊';
+    document.getElementById('cd-mins').textContent = '🎆';
+    document.getElementById('cd-secs').textContent = '✨';
+
+    document.getElementById('countdown-msg').textContent =
+      '🎉 It’s Khmer New Year! សួស្តីឆ្នាំថ្មី! Enjoy the celebration! 💦';
+
+    return;
+  }
+
+  // ⏳ BEFORE NEW YEAR (countdown)
+  const diff = start - now;
+
+  if (diff > 0) {
+    const days = Math.floor(diff / 86400000);
+    const hrs = Math.floor((diff % 86400000) / 3600000);
+    const mins = Math.floor((diff % 3600000) / 60000);
+    const secs = Math.floor((diff % 60000) / 1000);
+
+    document.getElementById('cd-days').textContent = String(days).padStart(2, '0');
+    document.getElementById('cd-hours').textContent = String(hrs).padStart(2, '0');
+    document.getElementById('cd-mins').textContent = String(mins).padStart(2, '0');
+    document.getElementById('cd-secs').textContent = String(secs).padStart(2, '0');
+
+    document.getElementById('countdown-msg').textContent =
+      'The new year is coming...';
+  }
+}
+// start countdown
+updateCountdown();
+timer = setInterval(updateCountdown, 1000);
+
+/* SCROLL REVEAL */
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12 });
+
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
